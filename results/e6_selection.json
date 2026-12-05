@@ -1,0 +1,35 @@
+{
+ "2-D velocity, E~k^-3": {
+  "d": 2,
+  "s_field": 2.0,
+  "t_EB": 2.0,
+  "t_KF": 0.5,
+  "KF_admissible": false,
+  "EB_admissible": true,
+  "KSF_matern52_s": 3.5,
+  "EB_order": 4.0,
+  "KSF_order": 7.0
+ },
+ "2-D vorticity, E_omega~k^-1": {
+  "d": 2,
+  "s_field": 1.0,
+  "t_EB": 1.0,
+  "t_KF": 0.0,
+  "KF_admissible": false,
+  "EB_admissible": false,
+  "KSF_matern52_s": 3.5,
+  "EB_order": 2.0,
+  "KSF_order": 7.0
+ },
+ "3-D velocity, E~k^-5/3": {
+  "d": 3,
+  "s_field": 1.8333333333333335,
+  "t_EB": 1.8333333333333335,
+  "t_KF": 0.16666666666666674,
+  "KF_admissible": false,
+  "EB_admissible": true,
+  "KSF_matern52_s": 4.0,
+  "EB_order": 3.666666666666667,
+  "KSF_order": 8.0
+ }
+}

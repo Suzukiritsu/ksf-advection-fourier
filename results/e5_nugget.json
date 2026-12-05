@@ -1,0 +1,76 @@
+{
+ "eps": 1e-08,
+ "lim2d": [
+  {
+   "ell_cells": 1.0,
+   "gauss_share_below_eps": 0.0,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 0.015149612777975748,
+   "matern52_cond": 66.50192291105918
+  },
+  {
+   "ell_cells": 1.5,
+   "gauss_share_below_eps": 0.0080108642578125,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 0.0030142310505735462,
+   "matern52_cond": 750.5396415048579
+  },
+  {
+   "ell_cells": 2.0,
+   "gauss_share_below_eps": 0.2089385986328125,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 0.0008370535509030631,
+   "matern52_cond": 4804.148074976371
+  },
+  {
+   "ell_cells": 3.0,
+   "gauss_share_below_eps": 0.6351165771484375,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 0.0001238986380725626,
+   "matern52_cond": 73025.81863838567
+  },
+  {
+   "ell_cells": 5.0,
+   "gauss_share_below_eps": 0.8621673583984375,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 1.0244862073096169e-05,
+   "matern52_cond": 2453204.5488816295
+  },
+  {
+   "ell_cells": 9.9,
+   "gauss_share_below_eps": 0.9626312255859375,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 3.4554553855978325e-07,
+   "matern52_cond": 285144467.90671545
+  },
+  {
+   "ell_cells": 15.0,
+   "gauss_share_below_eps": 0.9831352233886719,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 4.349343762461413e-08,
+   "matern52_cond": 5200662063.434464
+  },
+  {
+   "ell_cells": 20.0,
+   "gauss_share_below_eps": 0.9902305603027344,
+   "matern52_share_below_eps": 0.0,
+   "matern52_lam_min": 1.0338876303491873e-08,
+   "matern52_cond": 38894348647.61093
+  }
+ ],
+ "refine": {
+  "9.9": {
+   "lam_min": 3.4554553707909766e-07,
+   "lam_max": 98.5303987467285,
+   "cond": 285144469.1765017,
+   "corner_loss_per_step": 0.02812579249947192
+  },
+  "19.8": {
+   "lam_min": 1.0871203563092998e-08,
+   "lam_max": 394.1215947872641,
+   "cond": 36253722276.462585,
+   "corner_loss_per_step": 0.47912905308840054
+  },
+  "cond_ratio": 127.1415938073899
+ }
+}
